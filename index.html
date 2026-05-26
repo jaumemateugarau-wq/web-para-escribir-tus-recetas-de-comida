@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mis Recetas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍳 Mis Recetas</h1>
+
+    <div class="form">
+      <input type="text" id="title" placeholder="Título de la receta" />
+      <textarea id="description" placeholder="Escribe tu receta..."></textarea>
+      <input type="file" id="image" accept="image/*" />
+      <button onclick="addRecipe()">Guardar receta</button>
+    </div>
+
+    <!-- 🔍 BUSCADOR NUEVO -->
+    <input 
+      type="text" 
+      id="search" 
+      placeholder="🔍 Buscar recetas..."
+      oninput="renderRecipes()"
+      class="search"
+    />
+
+    <h2>📖 Recetas guardadas</h2>
+    <div id="recipes"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
